@@ -3,5 +3,12 @@ base = "dark"
 primaryColor = "#00E5FF"
 backgroundColor = "#0B0F1A"
 secondaryBackgroundColor = "#141A2E"
-textColor = "#E8ECF8"
+textColor = "#F2F5FF"
 font = "sans serif"
+
+[server]
+headless = true
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
