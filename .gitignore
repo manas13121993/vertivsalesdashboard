@@ -1,0 +1,7 @@
+# Never commit tracker data or passwords
+*.xlsx
+*.xls
+*.csv
+.streamlit/secrets.toml
+__pycache__/
+.venv/
